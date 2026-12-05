@@ -2,7 +2,7 @@
 
 ## Why Am I Collecting All Inner City Releases?
 
-Objectively stated, Inner City is widely respected by collectors and critics for making vital European and contemporary jazz-fusion accessible in the late 1970s and early 1980s.  What I've found with my own ears is that Inner City (the studios, producers and engineers) had a secret sauce.
+Objectively stated, Inner City was widely respected by collectors and critics for making vital European and contemporary jazz-fusion accessible in the late 1970s and early 1980s.  Subjectively, it's abundantly clear they had a secret sauce.
 
 | <img src="exhibit_a_front.jpg" width="250"> | <img src="exhibit_a_back.jpg" width="250"> |
 | :---: | :---: |
