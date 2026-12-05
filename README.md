@@ -20,7 +20,18 @@ In practical terms, contrasting Malo and the Inner City ethos against Steely Dan
 
 That's enough for me, let's listen to all available Inner City Records (turns out, there is indeed some really fine stuff in the discography).  The Playlist:  https://open.spotify.com/playlist/4IAuKHNvri2ZkQK6MsyVI1?si=fc1cca02548c4595
 
-Sadly,  Exhibit A is not available on Spotify,  you can find it here: https://www.youtube.com/watch?v=ynvJEdMHQtc and higher fidelity individual tracks on YT.  You can also contact Wayne directly he may have some hifi cassettes left over,  and he will most likely have CDs.  The cassettes sound incredible for the two dozen or so plays you'll get out of them,  I wore mine out,  it sounded so much better than digital media.
+While Exhibit A is not available on Spotify,  you can find it here: https://www.youtube.com/watch?v=ynvJEdMHQtc and higher fidelity individual tracks on YT.  You can also contact Wayne directly he may have some hifi cassettes left over,  and he will most likely have CDs.  The cassettes sound incredible for the two dozen or so plays you'll get out of them,  I wore mine out,  it sounded so much better than digital media.
+
+### Epilogue
+
+The retrieval went better than I could have imagined.  Inner City truly had impeccable taste (haven't hit a bad track yet).
+
+| | | |
+| :---: | :---: | :---: |
+| ![now playing 1](spot1.png) | ![now playing 2](spot2.png) | ![now playing 3](spot3.png) |
+| | | |
+
+Will be filling in the gaps with youtube links in the registry and documents, and will build the youtube playlist manually(to keep this exercise free).
 
 ## Retrieval Repo
 
